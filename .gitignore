@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.flet/
+build/
+dist/
+*.log
+

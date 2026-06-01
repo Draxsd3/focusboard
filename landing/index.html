@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusBoard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-slate-50 text-slate-950">
+    <main>
+      <section class="soft-grid min-h-screen px-6 py-10">
+        <div class="mx-auto flex min-h-[calc(100vh-5rem)] max-w-6xl flex-col justify-between">
+          <nav class="flex items-center justify-between">
+            <strong class="text-xl tracking-tight">FocusBoard</strong>
+            <a
+              href="http://127.0.0.1:8001"
+              target="_blank"
+              class="rounded-md bg-slate-950 px-4 py-2 text-sm font-semibold text-white transition hover:bg-slate-800"
+            >
+              Acessar sistema
+            </a>
+          </nav>
+
+          <div class="grid gap-10 py-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
+            <div>
+              <p class="mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-emerald-700">
+                Flask + Flet + Tailwind
+              </p>
+              <h1 class="max-w-3xl text-5xl font-black leading-tight tracking-tight md:text-7xl">
+                Organize tarefas de foco em uma aplicacao full stack simples.
+              </h1>
+              <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-600">
+                O FocusBoard combina uma API Flask documentada, uma interface desktop/web em
+                Flet e uma landing page estatica com Tailwind CSS.
+              </p>
+            </div>
+
+            <div class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+              <div class="mb-4 flex items-center justify-between border-b border-slate-200 pb-4">
+                <span class="font-semibold">Resumo da API</span>
+                <span class="rounded bg-emerald-100 px-2 py-1 text-xs font-bold text-emerald-700">
+                  Online
+                </span>
+              </div>
+              <div class="space-y-3">
+                <div class="rounded-md border border-slate-200 p-4">
+                  <p class="text-sm font-semibold text-slate-500">GET</p>
+                  <p class="font-mono text-sm">/api/tasks</p>
+                </div>
+                <div class="rounded-md border border-slate-200 p-4">
+                  <p class="text-sm font-semibold text-slate-500">GET</p>
+                  <p class="font-mono text-sm">/api/tasks/summary</p>
+                </div>
+                <div class="rounded-md border border-slate-200 p-4">
+                  <p class="text-sm font-semibold text-slate-500">POST</p>
+                  <p class="font-mono text-sm">/api/tasks</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid gap-4 pb-4 md:grid-cols-3">
+            <article class="rounded-lg border border-slate-200 bg-white p-5">
+              <h2 class="font-bold">Backend Flask</h2>
+              <p class="mt-2 text-sm leading-6 text-slate-600">
+                Blueprints, endpoints documentados com Swagger e validacao de entrada com Pydantic.
+              </p>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-5">
+              <h2 class="font-bold">Frontend Flet</h2>
+              <p class="mt-2 text-sm leading-6 text-slate-600">
+                Tela para listar tarefas da API e formulario para cadastrar novos registros.
+              </p>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-5">
+              <h2 class="font-bold">Landing Page</h2>
+              <p class="mt-2 text-sm leading-6 text-slate-600">
+                Pagina estatica com apresentacao do projeto e instrucoes de execucao.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="execucao" class="px-6 py-16">
+        <div class="mx-auto max-w-6xl">
+          <div class="max-w-3xl">
+            <p class="text-sm font-semibold uppercase tracking-[0.22em] text-emerald-700">
+              Como executar
+            </p>
+            <h2 class="mt-3 text-4xl font-black tracking-tight">Rodando localmente</h2>
+            <p class="mt-4 leading-7 text-slate-600">
+              Instale as dependencias uma vez e execute cada parte em um terminal separado.
+            </p>
+          </div>
+
+          <div class="mt-8 grid gap-5 lg:grid-cols-3">
+            <div class="rounded-lg bg-slate-950 p-5 text-white">
+              <p class="mb-3 text-sm font-bold text-emerald-300">1. Dependencias</p>
+              <pre class="overflow-auto text-sm"><code>python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt</code></pre>
+            </div>
+            <div class="rounded-lg bg-slate-950 p-5 text-white">
+              <p class="mb-3 text-sm font-bold text-emerald-300">2. Backend</p>
+              <pre class="overflow-auto text-sm"><code>python backend/run.py</code></pre>
+              <p class="mt-4 text-sm text-slate-300">Swagger: http://127.0.0.1:5000/apidocs</p>
+            </div>
+            <div class="rounded-lg bg-slate-950 p-5 text-white">
+              <p class="mb-3 text-sm font-bold text-emerald-300">3. Frontend e landing</p>
+              <pre class="overflow-auto text-sm"><code>python frontend/main.py
+
+cd landing
+python -m http.server 8080</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+
